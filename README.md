@@ -231,7 +231,7 @@ Los créditos son exclusivamente del autor. Para pedir una autorización, escrib
 
 **Javier Gómez M.** · Ingeniero Industrial · Especialista en Energías Renovables y Eficiencia Energética
 
-[Portafolio](https://ingjaviergomezm.github.io/) · [GitHub](https://github.com/ingjaviergomezm) · [LinkedIn](https://www.linkedin.com/in/ingjaviergomezm/)
+[Portafolio](https://ingjaviergomezm.github.io/) · [GitHub](https://github.com/ingjaviergomezm) · [LinkedIn](https://www.linkedin.com/in/jogomezm/)
 
 <sub>"Si es medible, es mejorable."</sub>
 
